@@ -8,6 +8,7 @@ HTML = """
 <!DOCTYPE html>
 <html lang="it">
 <head>
+<meta name="google-site-verification" content="9E-tHQf-7fQOTyfReQkf-Q91TxX0O-G3NCVoy7RNNhU" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Generatore gratuito di password sicure e casuali. Crea password ad alta sicurezza e verifica la loro robustezza.">
